@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+textarea {
+  width: 80%;
+  height: 100px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+button {
+  padding: 10px 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#qrContainer {
+  margin-top: 20px;
+}
